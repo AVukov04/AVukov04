@@ -1,6 +1,8 @@
 # Hi, I'm Aleks Vukov 👋
 
-Information Technology student at New Bulgarian University, passionate about backend development and creating reliable, scalable applications. Currently expanding my expertise in enterprise-level Java development and modern software architecture patterns.
+Information Technology student at New Bulgarian University.<br>
+Passionate about backend development and creating reliable, scalable applications.<br>
+Currently expanding my expertise in enterprise Java and software architecture.
 
 ### 🎯 Current Focus
 
